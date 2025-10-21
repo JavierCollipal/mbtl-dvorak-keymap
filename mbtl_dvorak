@@ -1,0 +1,69 @@
+// MELTY BLOOD TYPE LUMINA - Programmer Dvorak Competitive Layout
+// Designed for left-hand dominant ambidextrous player
+// Left Hand: Movement + Defense (Speed & Timing)
+// Right Hand: All Offense (Damage Output)
+//
+// Created: October 21, 2025
+// For: wakibaka competitive MBTL play
+
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+
+    name[Group1]= "MBTL Competitive (Programmer Dvorak)";
+
+    // ═══════════════════════════════════════════════════════════
+    // LEFT HAND - MOVEMENT + DEFENSE (Dominant Hand)
+    // ═══════════════════════════════════════════════════════════
+
+    // Movement Keys (Programmer Dvorak positions)
+    // Home Row: A O E U I
+
+    key <AC01> { [ a, A ] };              // A = Left (Walk/Dash Left)
+    key <AC02> { [ o, O ] };              // O = Right (Walk/Dash Right)
+
+    // Upper Row Jumps
+    key <AD01> { [ semicolon, colon ] };  // ; = Block/Shield (hold)
+    key <AD02> { [ comma, less ] };       // , = Down (crouch) - if needed
+    key <AD03> { [ period, greater ] };   // . = (reserved)
+    key <AD04> { [ p, P ] };              // P = (reserved)
+
+    // Top Row (number row in Programmer Dvorak)
+    key <AE03> { [ e, E ] };              // E = Up-Left (Jump Back)
+    key <AE07> { [ u, U ] };              // U = Up (Neutral Jump)
+    key <AE08> { [ i, I ] };              // I = Up-Right (Jump Forward)
+
+    // Defense Keys
+    key <AD12> { [ q, Q ] };              // Q = Parry/Counter
+    key <AC07> { [ j, J ] };              // J = Backdash/Dodge
+    key <AC08> { [ k, K ] };              // K = Moon Drive
+
+    // ═══════════════════════════════════════════════════════════
+    // RIGHT HAND - ALL OFFENSE (Attack Hand)
+    // ═══════════════════════════════════════════════════════════
+
+    // Attack Buttons (Home Row Right Side)
+    key <AC06> { [ h, H ] };              // H = Light Attack (A button)
+    key <AC09> { [ t, T ] };              // T = Medium Attack (B button)
+    key <AC10> { [ n, N ] };              // N = Heavy Attack (C button)
+    key <AC11> { [ s, S ] };              // S = Shield Attack (D button)
+
+    // Special Move Modifiers
+    key <AC05> { [ d, D ] };              // D = EX Move Modifier
+    key <AC04> { [ g, G ] };              // G = Rapid Beat/Autocombo
+
+    // Utility
+    key <AE12> { [ minus, underscore ] }; // - = Throw
+    key <AD11> { [ apostrophe, quotedbl ] }; // ' = Taunt
+
+    // ═══════════════════════════════════════════════════════════
+    // SYSTEM KEYS (Unchanged)
+    // ═══════════════════════════════════════════════════════════
+
+    key <ESC>  { [ Escape ] };            // ESC = Pause
+    key <TAB>  { [ Tab, ISO_Left_Tab ] }; // TAB = Scoreboard
+    key <RTRN> { [ Return ] };            // Enter = Confirm
+    key <BKSP> { [ BackSpace ] };         // Backspace = Back
+
+    // Include base Programmer Dvorak for other keys
+    include "us(dvp)"
+};

@@ -1,0 +1,14 @@
+# MBTL Dvorak Keymap - .gitignore
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
